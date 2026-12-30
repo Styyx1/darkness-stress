@@ -1,9 +1,9 @@
-modname = "PlaceHolder"
-license = "PlaceHolder"
-description = "PlaceHolder"
-modversion = "1.0.0"
+modname = "stressful-darkness"
+license = "proprietary"
+description = "darkness causes stress"
+modversion = "2.2.0"
 
 [Configs]
-#rex_toml = true
-#use-fui = true
-#use-hook-utils = true
+rex_toml = true
+use-fui = true
+use-hook-utils = true
