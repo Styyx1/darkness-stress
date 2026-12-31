@@ -331,7 +331,7 @@ void ActorUpdate::FadeActor(RE::Actor* a_actor)
     {
         fullDist = noDist + 1.0f;
     }
-    float fadeRange            = fullDist - noDist;
+    float fadeRange                  = fullDist - noDist;
     static constexpr float kMinAlpha = 0.05f;
 
     auto proc = a_actor->GetHighProcess();
@@ -512,7 +512,6 @@ void MENU::RegisterSTFUTool()
 
 void Lis(SKSE::MessagingInterface::Message* a_msg)
 {
-
     switch (a_msg->type)
     {
         case SKSE::MessagingInterface::kDataLoaded:
